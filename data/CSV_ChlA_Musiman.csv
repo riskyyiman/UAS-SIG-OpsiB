@@ -1,0 +1,5 @@
+system:index,CHL_max,CHL_mean,CHL_median,CHL_min,CHL_stdDev,musim,.geo
+0,100.0,8.091736788181807,3.23494553194877,0.01,11.822009629217428,DJF_Barat,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,100.0,6.05928636984741,3.7430959427156645,0.020912045414253403,6.260948939036911,MAM_Peralihan1,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,100.0,5.132275183745244,2.730083759871627,0.012532342606944202,6.444694954274102,JJA_Timur,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,100.0,12.418795590556872,12.249875092834346,0.01,4.916346198560576,SON_Peralihan2,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>ZONA</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">1.2190972566605</MDI>
+      <MDI key="STATISTICS_MAXIMUM">3.0370941162109</MDI>
+      <MDI key="STATISTICS_MEAN">2.8082508528028</MDI>
+      <MDI key="STATISTICS_STDDEV">0.38725473374551</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">46.95</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

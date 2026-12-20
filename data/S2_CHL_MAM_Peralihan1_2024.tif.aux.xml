@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>CHL</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">1.6041842699051</MDI>
+      <MDI key="STATISTICS_MAXIMUM">41.019607543945</MDI>
+      <MDI key="STATISTICS_MEAN">5.2288046864304</MDI>
+      <MDI key="STATISTICS_STDDEV">4.056856746044</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">43.52</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
